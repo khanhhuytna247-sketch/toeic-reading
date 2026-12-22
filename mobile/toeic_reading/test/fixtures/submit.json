@@ -1,0 +1,19 @@
+{
+ "status": 200,
+ "body": {
+  "attempt_id": "0644f40b-01fa-4adc-8a1a-c5aeab403459",
+  "exam_id": "0b7ce32b-78dc-4a2e-b350-976dd10e46f1",
+  "exam_title": "TOEIC Reading – Đề mẫu số 1",
+  "attempt_no": 1,
+  "status": "SUBMITTED",
+  "submit_reason": "USER",
+  "started_at": "2026-12-21T11:46:36.024521Z",
+  "deadline_at": "2026-12-21T13:01:36.024521Z",
+  "submitted_at": "2026-12-21T11:46:36.334924Z",
+  "total_questions": 10,
+  "correct_count": 0,
+  "wrong_count": 2,
+  "skipped_count": 8,
+  "accuracy_percent": 0.0
+ }
+}

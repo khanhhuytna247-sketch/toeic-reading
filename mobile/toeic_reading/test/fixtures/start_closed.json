@@ -1,0 +1,9 @@
+{
+ "status": 409,
+ "body": {
+  "detail": {
+   "code": "EXAM_CLOSED",
+   "message": "Đề thi đã đóng"
+  }
+ }
+}

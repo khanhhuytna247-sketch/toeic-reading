@@ -1,0 +1,335 @@
+{
+ "status": 201,
+ "body": {
+  "id": "0644f40b-01fa-4adc-8a1a-c5aeab403459",
+  "exam_id": "0b7ce32b-78dc-4a2e-b350-976dd10e46f1",
+  "exam_title": "TOEIC Reading – Đề mẫu số 1",
+  "attempt_no": 1,
+  "status": "IN_PROGRESS",
+  "started_at": "2026-12-21T11:46:36.024521Z",
+  "deadline_at": "2026-12-21T13:01:36.024521Z",
+  "server_time": "2026-12-21T11:46:36.105599Z",
+  "remaining_seconds": 4499,
+  "submitted_at": null,
+  "submit_reason": null,
+  "total_questions": 10,
+  "answered_count": 0,
+  "parts": [
+   {
+    "part_number": 5,
+    "directions": "A word or phrase is missing in each of the sentences below. Select the best answer.",
+    "groups": [
+     {
+      "id": "a93055e6-9a1c-46ba-a744-6d583fc5e3c9",
+      "group_type": "STANDALONE",
+      "instruction": null,
+      "passages": [],
+      "questions": [
+       {
+        "id": "a705aa28-37e8-4f7f-afd0-4a11599861f6",
+        "question_number": 104,
+        "stem": "The quarterly report ------- to the board of directors next Monday.",
+        "options": [
+         {
+          "id": "dc49bfb1-811c-4e1a-b521-c14221cbe2fc",
+          "content": "presented"
+         },
+         {
+          "id": "83c7a7d6-82f1-4ccd-8917-8a04c9e56367",
+          "content": "is presenting"
+         },
+         {
+          "id": "5b5ff635-09f8-489a-9dbf-963b94d1c615",
+          "content": "will be presented"
+         },
+         {
+          "id": "6280c969-dc87-465a-a5b8-cb5a26d046e4",
+          "content": "presents"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "98f52fb0-025d-403f-a9a4-1276ae37e3f9",
+      "group_type": "STANDALONE",
+      "instruction": null,
+      "passages": [],
+      "questions": [
+       {
+        "id": "fa0d855b-c297-466d-90fc-ab861144c444",
+        "question_number": 103,
+        "stem": "All visitors must sign in at the front desk ------- entering the laboratory.",
+        "options": [
+         {
+          "id": "32ce00e8-e66e-40fd-a8c4-2523d2770cd0",
+          "content": "until"
+         },
+         {
+          "id": "bd3f5cfd-e83f-421b-9a4a-d1007805514d",
+          "content": "during"
+         },
+         {
+          "id": "2326e62b-b39a-4b41-8b47-88e5d0334445",
+          "content": "since"
+         },
+         {
+          "id": "d5b88df0-f176-4649-9cab-9cb7964a4386",
+          "content": "before"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "a5586c24-3a9d-46ce-b250-955ad0d9c03b",
+      "group_type": "STANDALONE",
+      "instruction": null,
+      "passages": [],
+      "questions": [
+       {
+        "id": "6484376f-2403-420b-a4c7-c2c74184442a",
+        "question_number": 102,
+        "stem": "The new software allows employees to submit expense reports more ------- than before.",
+        "options": [
+         {
+          "id": "f6574e7a-da3a-4a1b-bbd2-cb98f0b5df31",
+          "content": "quick"
+         },
+         {
+          "id": "2130869a-95d8-443d-94b1-1f9bdd03161d",
+          "content": "quickness"
+         },
+         {
+          "id": "8ba9cafd-b3b8-43fb-a622-8621a6165220",
+          "content": "quickly"
+         },
+         {
+          "id": "be079ff0-7886-4da9-9f64-de406ecea8a6",
+          "content": "quicker"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "06f73e84-ff41-4ef4-a179-6780ffe83caa",
+      "group_type": "STANDALONE",
+      "instruction": null,
+      "passages": [],
+      "questions": [
+       {
+        "id": "48c0589a-1ae1-4ccb-b2be-3df014a6fd88",
+        "question_number": 101,
+        "stem": "Ms. Durkin asked for volunteers to help ------- with the employee fitness program.",
+        "options": [
+         {
+          "id": "92d1e63a-d50c-4351-b2f0-46eb697d8a73",
+          "content": "hers"
+         },
+         {
+          "id": "691d866b-baed-4b6d-9008-9d680a721a89",
+          "content": "her"
+         },
+         {
+          "id": "10e2e188-a3f4-44ae-bacf-7f7ec09c0ae9",
+          "content": "she"
+         },
+         {
+          "id": "c33670f5-1e8b-484f-9d77-f484babb3bd7",
+          "content": "herself"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part_number": 6,
+    "directions": "Read the texts that follow. A word, phrase, or sentence is missing in parts of each text.",
+    "groups": [
+     {
+      "id": "eb122833-bd0f-40a1-b3ff-777139f3a699",
+      "group_type": "TEXT_COMPLETION",
+      "instruction": "Questions 131-134 refer to the following advertisement.",
+      "passages": [
+       {
+        "id": "94dff7f9-d018-42b6-8f18-17a53e752a87",
+        "title": "Advertisement",
+        "passage_type": "TEXT",
+        "content": "With Global Strength Gym's 30-day trial period, you get the opportunity to try out our classes, equipment, and facilities. {{131}} It's completely risk-free! To sign up, we require your contact information and payment details, but you will only be charged if you are a member for {{132}} 30 days. If you decide within this time that you no longer want to be a member of Global Strength, {{133}} visit our Web site at www.gsgym.com. On the Membership page, elect to {{134}} your membership and enter the necessary information. It's that easy!",
+        "image_path": null,
+        "image_url": null
+       }
+      ],
+      "questions": [
+       {
+        "id": "3857e91b-eb79-40fe-8b54-82eacedabe43",
+        "question_number": 131,
+        "stem": null,
+        "options": [
+         {
+          "id": "849ba45a-15aa-4b8d-b407-3e3de3d848cf",
+          "content": "Throughout the trial, you pay nothing and sign no contract."
+         },
+         {
+          "id": "64a1c046-2d5d-4ced-baaf-a1e61994246a",
+          "content": "Weight-lifting classes are not currently available."
+         },
+         {
+          "id": "8bd4238f-1a43-4031-b301-a7bb876ea389",
+          "content": "A cash deposit is required when you sign up for membership."
+         },
+         {
+          "id": "e1ef953f-8d15-4984-a18e-2de71e900e99",
+          "content": "All questions should be e-mailed to customerservice@gsgym.com."
+         }
+        ]
+       },
+       {
+        "id": "5d8d2af9-32e8-4634-bb72-67026b1d4d2e",
+        "question_number": 132,
+        "stem": null,
+        "options": [
+         {
+          "id": "bf4a03c5-d373-4b4a-998d-cd1fb8b33b80",
+          "content": "less than"
+         },
+         {
+          "id": "fb865234-9e65-43d7-b2d0-87e73c227392",
+          "content": "not even"
+         },
+         {
+          "id": "3ccd5702-3f56-4318-920a-c19d23cf3098",
+          "content": "over"
+         },
+         {
+          "id": "ec279329-2d1b-44a3-8ffa-3e599e93ceff",
+          "content": "almost"
+         }
+        ]
+       },
+       {
+        "id": "2e4f9207-135b-45ca-ab4e-8eee7a007412",
+        "question_number": 133,
+        "stem": null,
+        "options": [
+         {
+          "id": "39aa470b-4178-4898-89a4-446a8a196360",
+          "content": "justly"
+         },
+         {
+          "id": "08b3914c-a296-4acd-b006-4978f572c04f",
+          "content": "regularly"
+         },
+         {
+          "id": "e00a819f-8515-49ae-8fe9-df232ffe57a3",
+          "content": "evenly"
+         },
+         {
+          "id": "ebf73f5b-7cf9-43a5-965a-19d1e62d75dc",
+          "content": "simply"
+         }
+        ]
+       },
+       {
+        "id": "31416acb-d114-4c25-9db0-fb830be88bcd",
+        "question_number": 134,
+        "stem": null,
+        "options": [
+         {
+          "id": "96dee472-c9ba-4680-8253-ea3859a1dce8",
+          "content": "renew"
+         },
+         {
+          "id": "4ff344ff-64a8-4328-b06c-6fe3db24b7c0",
+          "content": "extend"
+         },
+         {
+          "id": "13cf5460-ef95-48c4-ac20-027f65df507f",
+          "content": "cancel"
+         },
+         {
+          "id": "75e86dc5-e8e7-442d-8e2c-89d59fd7ad74",
+          "content": "initiate"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part_number": 7,
+    "directions": "Read the texts and select the best answer for each question.",
+    "groups": [
+     {
+      "id": "a1fcd271-45c7-420a-99bc-b2114b34b552",
+      "group_type": "SINGLE_PASSAGE",
+      "instruction": "Questions 147-148 refer to the following e-mail.",
+      "passages": [
+       {
+        "id": "dfe0a765-3006-42d3-baa3-78718b601298",
+        "title": "E-mail",
+        "passage_type": "TEXT",
+        "content": "To: All staff\nFrom: Linda Park, Facilities Manager\nDate: March 3\nSubject: Parking lot repairs\nStarting Monday, March 10, the north parking lot will be closed for resurfacing. The work is expected to take five days. During this time, employees may park in the south lot or at the Riverside Garage, where the company will cover the daily fee. Please show your employee badge at the garage entrance. We apologize for any inconvenience.",
+        "image_path": null,
+        "image_url": "/api/v1/images/50aef09f-4e49-4805-b22d-d085f17c4f32"
+       }
+      ],
+      "questions": [
+       {
+        "id": "e09679e0-4924-44ba-be1d-f75c20172671",
+        "question_number": 147,
+        "stem": "What is the purpose of the e-mail?",
+        "options": [
+         {
+          "id": "359d55d7-2008-4e69-b8eb-e4f0f4e0b347",
+          "content": "To change working hours"
+         },
+         {
+          "id": "11487430-d31c-45fa-8184-b4f88e1c97db",
+          "content": "To request volunteers"
+         },
+         {
+          "id": "2c794c43-ceee-49d4-82b1-64de47dd6b99",
+          "content": "To introduce a new manager"
+         },
+         {
+          "id": "a8920cb7-c22d-475f-8226-ad64dc4502d4",
+          "content": "To announce a temporary closure"
+         }
+        ]
+       },
+       {
+        "id": "000f9120-37e8-4856-92ae-c7a6f09eae53",
+        "question_number": 148,
+        "stem": "What are employees asked to do at the Riverside Garage?",
+        "options": [
+         {
+          "id": "512efd69-07e5-4019-9bbb-93243ae10a4e",
+          "content": "Register online"
+         },
+         {
+          "id": "321bd787-7613-4c3f-bd94-e9c2ae0c8e38",
+          "content": "Pay the daily fee"
+         },
+         {
+          "id": "75e070b8-1dcc-4aed-906c-0a9b25a718cb",
+          "content": "Arrive before 8 A.M."
+         },
+         {
+          "id": "3cd0c12e-7d5d-450f-93a6-18c0249df149",
+          "content": "Show an employee badge"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "answers": []
+ }
+}

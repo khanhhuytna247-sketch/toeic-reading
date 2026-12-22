@@ -1,0 +1,14 @@
+API=http://127.0.0.1:8001/api/v1 DB=toeic_it_test
+PASS Chạy khi chưa hết giờ: không finalize attempt còn thời gian | exit=0; log='2026-12-21 23:10:21,121 INFO __main__: Finalized 0 expired attempt(s)'; 4 attempt vẫn in_progress
+PASS GV đóng đề sớm: attempt tự nộp ngay (reason exam_closed) | status=SUBMITTED reason=EXAM_CLOSED correct=2/100
+waiting 75 s for the 1-minute deadline and the scheduled close …
+PASS Sau deadline, trước khi chạy script: attempt vẫn in_progress (không ai gọi API) | time_up=IN_PROGRESS close_at=IN_PROGRESS
+PASS Lần 1: finalize attempt hết deadline (reason time_up) | exit=0; log='2026-12-21 23:11:37,987 INFO __main__: Finalized 2 expired attempt(s)'; TIME_UP correct=5 wrong=5 skipped=90/100
+PASS Lần 1: finalize attempt của đề đã tới giờ đóng (reason exam_closed) | EXAM_CLOSED submitted_at=2026-12-21 16:11:08.092891+00:00
+PASS Lần 1: KHÔNG finalize attempt còn thời gian | status=IN_PROGRESS
+PASS Lần 1: attempt GV đã đóng không bị chấm lại | finalized_at giữ nguyên 2026-12-21 16:10:21.572692+00:00
+PASS Lần 2: không chấm lại, kết quả & finalized_at không đổi, exit 0 | exit=0; log='2026-12-21 23:11:39,273 INFO __main__: Finalized 0 expired attempt(s)'
+PASS Kết quả & lịch sử của SV hiển thị attempt tự nộp | GET result → 200; GET history → 200, chứa attempt
+
+9/9 PASS
+EXIT=0
