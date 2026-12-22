@@ -1,0 +1,9 @@
+{
+ "status": 409,
+ "body": {
+  "detail": {
+   "code": "ATTEMPT_SUBMITTED",
+   "message": "Bài thi đã được nộp"
+  }
+ }
+}

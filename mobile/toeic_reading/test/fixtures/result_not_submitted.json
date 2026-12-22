@@ -1,0 +1,9 @@
+{
+ "status": 409,
+ "body": {
+  "detail": {
+   "code": "ATTEMPT_NOT_SUBMITTED",
+   "message": "Bài thi chưa nộp, chưa thể xem kết quả"
+  }
+ }
+}

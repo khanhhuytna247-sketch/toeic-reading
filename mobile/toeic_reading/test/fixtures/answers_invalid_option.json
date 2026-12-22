@@ -1,0 +1,10 @@
+{
+ "status": 422,
+ "body": {
+  "detail": {
+   "code": "INVALID_OPTION",
+   "message": "Đáp án không thuộc câu hỏi này",
+   "question_id": "a705aa28-37e8-4f7f-afd0-4a11599861f6"
+  }
+ }
+}

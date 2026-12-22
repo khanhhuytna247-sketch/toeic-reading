@@ -1,0 +1,29 @@
+.vscode/*
+!.vscode/extensions.json
+node_modules/
+backend/app/frontend/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Local secrets (use .env.example as the template)
+/.env
+
+# Office lock files
+~$*
+
+# Real TOEIC exam (copyrighted source, answer key) - local only, never commit
+/docs/real_exam/
+/docs/deliverables/Reading v03.docx
+/docs/deliverables/*Real_Exam*
+!/docs/deliverables/REAL_EXAM_HANDOVER.md
+/docs/screenshots/real_exam/
+
+# Screenshots (local evidence for the Word report only)
+/docs/screenshots/
+
+# Video and Word reports (submitted separately via Google Docs / Drive)
+/docs/deliverables/*.mp4
+/docs/deliverables/*.docx
+/docs/report/*.docx

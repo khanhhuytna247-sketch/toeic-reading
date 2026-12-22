@@ -1,0 +1,106 @@
+erDiagram
+  user ||--o{ exam : "created_by"
+  user ||--o{ exam_attempt : "takes (CASCADE)"
+  exam ||--|{ exam_version : "has (CASCADE)"
+  exam_version |o--o{ exam_version : "based_on"
+  exam_version ||--|{ exam_part : "Part 5/6/7 (CASCADE)"
+  exam_part ||--|{ question_group : "has (CASCADE)"
+  question_group ||--o{ passage : "0..3 passages (CASCADE)"
+  question_group ||--|{ question : "has (CASCADE)"
+  question ||--|{ question_option : "4 options A-D (CASCADE)"
+  exam ||--o{ exam_attempt : "NO ACTION"
+  exam_version ||--o{ exam_attempt : "graded on (NO ACTION)"
+  exam_attempt ||--o{ attempt_answer : "has (CASCADE)"
+  question ||--o{ attempt_answer : "NO ACTION"
+  question_option |o--o{ attempt_answer : "selected / correct snapshot"
+
+  user {
+    uniqueidentifier id PK
+    varchar email UK
+    varchar hashed_password
+    nvarchar full_name
+    bit is_active
+    bit is_superuser "lecturer"
+  }
+  exam {
+    uniqueidentifier id PK
+    nvarchar title
+    int duration_minutes "75"
+    varchar status "DRAFT PUBLISHED CLOSED ARCHIVED"
+    datetimeoffset open_at
+    datetimeoffset close_at
+    bit shuffle_questions
+    bit shuffle_options
+    uniqueidentifier created_by_id FK
+  }
+  exam_version {
+    uniqueidentifier id PK
+    uniqueidentifier exam_id FK
+    int version_no
+    varchar status "one PUBLISHED per exam"
+    uniqueidentifier based_on_version_id FK
+    nvarchar source_filename
+    int total_questions
+    datetimeoffset locked_at "first attempt"
+  }
+  exam_part {
+    uniqueidentifier id PK
+    uniqueidentifier exam_version_id FK
+    int part_number "5 6 7"
+    nvarchar directions
+  }
+  question_group {
+    uniqueidentifier id PK
+    uniqueidentifier exam_part_id FK
+    varchar group_type "STANDALONE TEXT_COMPLETION SINGLE DOUBLE TRIPLE"
+    nvarchar instruction
+    int question_from
+    int question_to
+    bit allow_shuffle
+  }
+  passage {
+    uniqueidentifier id PK
+    uniqueidentifier question_group_id FK
+    varchar passage_type "TEXT IMAGE"
+    nvarchar title
+    nvarchar_max content
+    nvarchar image_path
+  }
+  question {
+    uniqueidentifier id PK
+    uniqueidentifier question_group_id FK
+    uniqueidentifier exam_version_id FK
+    int question_number "101-200"
+    nvarchar_max stem
+    nvarchar_max hint
+    bit allow_shuffle_options
+  }
+  question_option {
+    uniqueidentifier id PK
+    uniqueidentifier question_id FK
+    varchar label "A-D"
+    nvarchar_max content
+    bit is_correct "one per question"
+  }
+  exam_attempt {
+    uniqueidentifier id PK
+    uniqueidentifier exam_id FK
+    uniqueidentifier exam_version_id FK
+    uniqueidentifier user_id FK
+    int attempt_no
+    varchar status "one IN_PROGRESS"
+    datetimeoffset started_at
+    datetimeoffset deadline_at "MIN(start+75, close_at)"
+    varchar submit_reason
+    int correct_count
+    int wrong_count
+    int skipped_count
+  }
+  attempt_answer {
+    uniqueidentifier id PK
+    uniqueidentifier attempt_id FK
+    uniqueidentifier question_id FK
+    uniqueidentifier selected_option_id FK
+    uniqueidentifier correct_option_id FK
+    bit is_correct
+  }

@@ -1,0 +1,39 @@
+TOEIC Reading – FINAL STATUS (2026-12-21)
+
+CP3  Edge cases (API thật + Emulator)                PASS   (kết quả phiên trước, không chạy lại)
+CP4  finalize_expired + tự nộp                         PASS   9/9 trên toeic_it_test (docs/testing/finalize_expired_check.log)
+CP4  Windows Task Scheduler                            PASS   task "TOEIC finalize expired", mỗi phút, LastTaskResult=0
+CP5  Figma – export ảnh                                PASS   10 ảnh trong docs/screenshots/figma/
+CP5  Figma – chỉnh nội dung (bỏ /495, DEMO, ...)       NOT DONE  Figma MCP hết hạn mức gói Starter; không sửa được file
+CP6  Backend pytest (toeic_test)                       PASS   133 passed
+CP6  ruff / mypy                                       PASS
+CP6  Alembic (dev DB toeic)                            PASS   current = head a27ffc96e000, alembic check: no changes
+CP6  Flutter analyze / test                            PASS   no issues; 68 passed, 2 skipped
+CP6  React build (tsc + vite)                          PASS   (trong container toeic-web-phase4, mã nguồn giống hệt repo)
+CP6  HTTP smoke (8000, 8001, 5173 health)              PASS   200
+CP6  Teacher website E2E lần này                       NOT TESTED  (dùng ảnh Playwright+Edge của CP2; không có mật khẩu gv.demo)
+CP6  Flutter app E2E lần này                           NOT TESTED  (dựa trên CP3 emulator; không chạy lại)
+Screenshots 5 nhóm (database/figma/teacher/student/mobile)  PASS
+Word report docs/deliverables/BaoCao_TOEIC_Reading.docx      PASS   18 ảnh nhúng, mở lại OK
+Video MP4                                              PASS   docs/deliverables/TOEIC_Reading_Demo.mp4 (3:47, quay 22/12)
+Google Drive link                                      NOT DONE  upload qua connector lỗi; cần tải thủ công
+Dọn dữ liệu DEMO                                        PASS   đã kiểm kê, KHÔNG xóa (cần cho demo), xem FINAL_HANDOVER.md
+Kiểm tra secret                                        PASS   .env bị ignore; lịch sử chỉ có giá trị mẫu "changethis"
+Git commit                                             PASS   (hash trong FINAL_HANDOVER.md)
+Git push                                               NOT DONE  repo không có remote
+
+--- Cập nhật 2026-12-21 (đồng bộ giao diện theo Figma) ---
+UI web giảng viên theo Figma (token màu, font Inter, sidebar navy, header, thống kê)   PASS  tsc + biome + vite build; Playwright+Edge teacher-ui.spec.ts đạt
+UI app Flutter theo Figma (danh sách đề, làm bài, kết quả, đăng nhập)                PASS  analyze sạch; 68 test đạt; demo_exam_flow_test trên emulator + API thật đạt
+Chức năng / API                                                                          KHÔNG ĐỔI (chỉ giao diện)
+Ảnh mới: docs/screenshots/teacher/ (8), docs/screenshots/student/ + mobile/01-12 (giao diện mới)
+Báo cáo Word theo mẫu: docs/deliverables/BaoCao_TOEIC_Reading_v2.docx (22 ảnh)
+
+--- Cập nhật 2026-12-22 ---
+CP5 Figma – chỉnh nội dung                              NOT DONE  thử lại use_figma: vẫn "tool call limit" gói Starter (seat View)
+Video giảng viên (Playwright + Edge, slowMo)            PASS   video.spec.ts chạy đạt, 1:45
+Video sinh viên (integration test + adb screenrecord)   PASS   video_demo_test.dart đạt, 1:44
+React: Biome + tsc (container = repo, 16 file đã so)    PASS
+Flutter analyze / test                                  PASS   no issues; 68 passed, 2 skipped
+Dữ liệu tạo thêm khi quay (dev DB, đều DEMO)            đề "[DEMO] Đề minh họa – video demo" (đã xuất bản) + 3 lượt thi của sv.demo
+                                                        (1 lượt tự nộp khi hết giờ do máy ngủ giữa chừng)

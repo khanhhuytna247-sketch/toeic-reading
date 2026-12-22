@@ -1,0 +1,10 @@
+{
+ "status": 409,
+ "body": {
+  "detail": {
+   "code": "ATTEMPT_IN_PROGRESS",
+   "message": "Bạn đang có một lượt thi chưa nộp cho đề này",
+   "attempt_id": "0644f40b-01fa-4adc-8a1a-c5aeab403459"
+  }
+ }
+}

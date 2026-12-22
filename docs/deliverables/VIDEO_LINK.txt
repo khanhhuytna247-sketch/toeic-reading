@@ -1,0 +1,35 @@
+VIDEO DEMO (đề thật) – bản dùng để bàn giao
+  File: docs/deliverables/TOEIC_Reading_Real_Exam_Demo.mp4  (chỉ có ở máy local, không commit vì chứa nội dung đề thật)
+  4 phút 35 giây (274,6 s) · 1280x800 · H.264 30 fps · không có âm thanh · 8,3 MB · quay ngày 22/12/2026
+  SHA-256: 2b34ad0ff56bebddfe9782ecec63c7fa752cb44730b10a6ba8952d2f9ae3dd78
+  Đã kiểm tra: ffmpeg giải mã toàn bộ file không lỗi; đã xem khung hình mỗi đoạn.
+
+Nội dung (thao tác thật; chỉ các thẻ tiêu đề là ảnh tĩnh):
+  0:00 Giới thiệu: đề Test 3 (Reading v03); ghi rõ đáp án do nhóm tự giải, lượt thi trên app là lượt KIỂM THỬ
+  0:14 Giảng viên – Microsoft Edge, ghi bằng Playwright (docs/testing/playwright-edge/tests/real-exam.spec.ts):
+       đăng nhập → danh sách đề (dữ liệu DEMO đã được dọn) → chọn DOCX đề thật → Kiểm tra file →
+       xem trước Part 5/6/7 (100 câu, 23 ảnh) → xác nhận tạo đề → sửa mô tả → xuất bản
+  1:37 Sinh viên – app Flutter trên Android Emulator, ghi bằng adb screenrecord
+       (mobile/toeic_reading/integration_test/real_exam_video_test.dart), tài khoản thử nghiệm sv.kiemthu4@example.com:
+       đăng nhập → chọn đề thật → Part 5 (chọn, đổi, hủy đáp án) → Part 6 → Part 7 (bài đọc ảnh, hai bài đọc) →
+       danh sách câu → nộp bài (cảnh báo 92 câu chưa làm) → kết quả 8/100 + giải thích → lịch sử
+  4:06 Giảng viên – Thống kê đề thật (1 lượt thi kiểm thử)
+  4:29 Kết thúc
+
+Không hiển thị mật khẩu hoặc token (ô mật khẩu bị che). Không sửa deadline hay dữ liệu đề để tạo kết quả.
+
+GOOGLE DRIVE: CHƯA UPLOAD, CHƯA CÓ LINK (không bịa link).
+  - Connector Google Drive phải gửi nội dung file trực tiếp trong lời gọi, không chứa được file nhị phân 8 MB.
+    Lần thử trước (video DEMO) cũng lỗi.
+  - Video có nội dung đề TOEIC có bản quyền và chưa được xác nhận quyền chia sẻ.
+  Làm thủ công, nếu được phép:
+    drive.google.com → Mới → Tải tệp lên → chọn file mp4 ở trên.
+    Nên chia sẻ cho từng người (email giảng viên) hoặc "Hạn chế".
+    Chỉ chọn "Bất kỳ ai có đường liên kết" nếu được phép công khai nội dung đề.
+    Sau đó dán link vào dòng LINK bên dưới và vào báo cáo Word.
+
+LINK: (chưa có)
+
+Video cũ (DEMO): docs/deliverables/TOEIC_Reading_Demo.mp4 vẫn được giữ, không còn dùng để bàn giao.
+  SHA-256 6ef42ec4b7ff06585cb0ff71182f13b9c5fa526da4dd059ea89308d1daedca18
+  Đề trong video cũ ("[DEMO] Đề minh họa – video demo") đã bị xoá khỏi CSDL khi dọn dữ liệu DEMO.

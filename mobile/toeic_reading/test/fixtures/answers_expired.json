@@ -1,0 +1,10 @@
+{
+ "status": 409,
+ "body": {
+  "detail": {
+   "code": "ATTEMPT_EXPIRED",
+   "message": "Đã hết thời gian làm bài, bài thi đã được nộp tự động",
+   "submit_reason": "TIME_UP"
+  }
+ }
+}

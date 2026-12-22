@@ -1,0 +1,24 @@
+{
+ "status": 200,
+ "body": {
+  "data": [
+   {
+    "id": "0b7ce32b-78dc-4a2e-b350-976dd10e46f1",
+    "title": "TOEIC Reading – Đề mẫu số 1",
+    "description": null,
+    "duration_minutes": 75,
+    "total_questions": 10,
+    "open_at": "2026-12-21T11:45:35.705092Z",
+    "close_at": null,
+    "availability": "OPEN",
+    "can_start": true,
+    "attempt_count": 0,
+    "submitted_count": 0,
+    "in_progress_attempt_id": null,
+    "last_result": null
+   }
+  ],
+  "count": 1,
+  "server_time": "2026-12-21T11:46:35.995620Z"
+ }
+}
